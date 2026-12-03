@@ -1,0 +1,12 @@
+{
+  "name": "games4yo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@12.25.1",
+  "scripts": {
+    "dev": "node scripts/run-game.mjs dev",
+    "build": "node scripts/run-game.mjs build",
+    "db": "pnpm --dir puzzle-db start"
+  }
+}

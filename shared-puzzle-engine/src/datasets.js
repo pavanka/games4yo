@@ -1,0 +1,145 @@
+// Themed early-reading word pools and Odd-One-Out picture sets
+
+export const WORD_POOLS = {
+  party: [
+    { word: 'CAKE', emoji: '🎂', hint: 'Sweet birthday treat with frosting!' },
+    { word: 'GIFT', emoji: '🎁', hint: 'A wrapped present with a bow!' },
+    { word: 'WISH', emoji: '✨', hint: 'Make one before you blow the candles!' },
+    { word: 'SING', emoji: '🎵', hint: 'Happy Birthday to you!' },
+    { word: 'HAT', emoji: '🥳', hint: 'A pointy party hat!' },
+    { word: 'FOUR', emoji: '4️⃣', hint: 'How many candles on your cake!' },
+  ],
+  sleepover: [
+    { word: 'STAR', emoji: '⭐', hint: 'Shines bright in the night sky!' },
+    { word: 'TENT', emoji: '⛺', hint: 'Cozy camp house for our sleepover!' },
+    { word: 'MOON', emoji: '🌙', hint: 'Glows softly above the tent!' },
+    { word: 'CAMP', emoji: '🏕️', hint: 'Sleeping outside under the stars!' },
+    { word: 'GLOW', emoji: '🌟', hint: 'Shooting stars do this in the dark!' },
+    { word: 'DARK', emoji: '🌌', hint: 'Nighttime sky color!' },
+  ],
+  bedtime: [
+    { word: 'BRUSH', emoji: '🪥', hint: 'Keeps your teeth sparkling clean!' },
+    { word: 'EAT', emoji: '🍽️', hint: 'Yummy dinner before bedtime!' },
+    { word: 'BATH', emoji: '🛁', hint: 'Warm bubbles and rubber ducky!' },
+    { word: 'BOOK', emoji: '📖', hint: 'Mom and Dad read this with you!' },
+    { word: 'BED', emoji: '🛏️', hint: 'Soft pillow and cozy blanket!' },
+    { word: 'SLEEP', emoji: '😴', hint: 'Close your eyes for sweet dreams!' },
+    { word: 'MOM', emoji: '👩', hint: 'Reads a bedtime story with Dad!' },
+    { word: 'DAD', emoji: '👨', hint: 'Reads a bedtime story with Mom!' },
+  ],
+  duck: [
+    { word: 'DUCK', emoji: '🦆', hint: 'Quack quack! Swims in the pond!' },
+    { word: 'POND', emoji: '💧', hint: 'Splish splash! Water for the ducklings!' },
+    { word: 'MUD', emoji: '🟤', hint: 'Squishy mud puddle!' },
+    { word: 'WING', emoji: '🪽', hint: 'Flap flap to fly in the sky!' },
+    { word: 'GOAT', emoji: '🐐', hint: 'A friendly winged goat!' },
+    { word: 'STAR', emoji: '🌟', hint: 'Magic rainbow sparkle!' },
+  ],
+  garden: [
+    { word: 'BUG', emoji: '🐞', hint: 'A tiny spotted garden friend!' },
+    { word: 'LEAF', emoji: '🍃', hint: 'Green leaf on a sunny plant!' },
+    { word: 'FROG', emoji: '🐸', hint: 'Ribbit! Hops in the garden!' },
+    { word: 'SEED', emoji: '🌱', hint: 'Grows into a pretty flower!' },
+    { word: 'SUN', emoji: '☀️', hint: 'Shines warm in the sky!' },
+    { word: 'BIRD', emoji: '🐦', hint: 'Chirps and flies above the trees!' },
+  ],
+};
+
+export const ODD_ONE_OUT_SETS = [
+  {
+    promptKey: 'odd:duck-gift-car',
+    prompt: 'Look inside the gifts! Which picture is the ODD ONE OUT?',
+    hint: 'Three gifts have a cute duck picture, and one has a car!',
+    items: [
+      { emoji: '🦆', label: 'Duck' },
+      { emoji: '🦆', label: 'Duck' },
+      { emoji: '🦆', label: 'Duck' },
+      { emoji: '🚗', label: 'Car' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:gifts-broccoli',
+    prompt: 'Which one is the ODD ONE OUT?',
+    hint: 'Three are wrapped birthday gifts, and one is a veggie!',
+    items: [
+      { emoji: '🎁', label: 'Gift' },
+      { emoji: '🎁', label: 'Gift' },
+      { emoji: '🎁', label: 'Gift' },
+      { emoji: '🥦', label: 'Broccoli' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:party-toothbrush',
+    prompt: 'Which one does NOT belong at the party?',
+    hint: 'Three are party things, and one is for brushing teeth!',
+    items: [
+      { emoji: '🎁', label: 'Gift' },
+      { emoji: '🎈', label: 'Balloon' },
+      { emoji: '🎂', label: 'Cake' },
+      { emoji: '🪥', label: 'Brush' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:fruits-car',
+    prompt: 'Tap the ODD ONE OUT!',
+    hint: 'Three are yummy fruits, and one has wheels!',
+    items: [
+      { emoji: '🍎', label: 'Apple' },
+      { emoji: '🍌', label: 'Banana' },
+      { emoji: '🍇', label: 'Grapes' },
+      { emoji: '🚗', label: 'Car' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:animals-shoe',
+    prompt: 'Which one is the ODD ONE OUT?',
+    hint: 'Three are cute animals, and one goes on your foot!',
+    items: [
+      { emoji: '🐶', label: 'Puppy' },
+      { emoji: '🐱', label: 'Kitty' },
+      { emoji: '🐰', label: 'Bunny' },
+      { emoji: '👟', label: 'Shoe' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:sky-carrot',
+    prompt: 'Which one is NOT in the night sky?',
+    hint: 'Three shine in the night sky, and one grows in the garden!',
+    items: [
+      { emoji: '⭐', label: 'Star' },
+      { emoji: '🌙', label: 'Moon' },
+      { emoji: '🌠', label: 'Comet' },
+      { emoji: '🥕', label: 'Carrot' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:pond-plane',
+    prompt: 'Tap the ODD ONE OUT!',
+    hint: 'Three are pond friends, and one is an airplane!',
+    items: [
+      { emoji: '🦆', label: 'Duck' },
+      { emoji: '🐸', label: 'Frog' },
+      { emoji: '🐟', label: 'Fish' },
+      { emoji: '✈️', label: 'Plane' },
+    ],
+    oddIndex: 3,
+  },
+  {
+    promptKey: 'odd:gifts-sock',
+    prompt: 'Which gift box picture is DIFFERENT?',
+    hint: 'Three are sparkly gifts, and one is a sock!',
+    items: [
+      { emoji: '🎁', label: 'Gift' },
+      { emoji: '🎀', label: 'Ribbon' },
+      { emoji: '🛍️', label: 'Bag' },
+      { emoji: '🧦', label: 'Sock' },
+    ],
+    oddIndex: 3,
+  },
+];

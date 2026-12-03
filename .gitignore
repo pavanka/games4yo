@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+.DS_Store
+*.db
+!puzzle-db/mistakes.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.log
+.env
+.env.*
